@@ -16,10 +16,22 @@ a{color:#ffb020}
 </head>
 <body><main>
 <h1>NextCandle privacy policy</h1>
-<small>Last updated 17 December 2026. This policy covers the Android app NextCandle (com.nextcandle.app).</small>
+<small>Last updated 18 December 2026. This policy covers the Android app NextCandle (com.nextcandle.app).</small>
 
 <h2>What stays on your phone</h2>
-<p>Your history, chart pictures, win and loss marks, settings and your Gemini API key are stored only on your phone. NextCandle has no server that receives them.</p>
+<p>Your history, chart pictures, win and loss marks, settings and your Gemini API key are stored only on your phone. They are never sent to us.</p>
+
+<h2>Your NextCandle account</h2>
+<p>NextCandle opens only after you create a free account with Continue with Google. Google then shares your name, email address and a Google account ID with NextCandle. Your account is kept in Google Firebase (Firebase Authentication), run by Google for us. We use it to identify your account and to give you your invite rewards. We never see your Google password and never post anything.</p>
+
+<h2>Invites and Premium</h2>
+<p>Every 10 friends who join with your invite link give you 30 days of Premium (no ads). To run this fairly we store, in Google Cloud Firestore:</p>
+<ul>
+<li>your invite code, and which accounts joined with it and when;</li>
+<li>for each phone, a one-way code (SHA-256 hash) made from the phone's Android ID, with the first account used on it and when. The Android ID itself is not stored. This lets one phone count only once, so reinstalling or switching accounts does not create new invites;</li>
+<li>the invite code that installed the app, read from Google Play's Install Referrer.</li>
+</ul>
+<p>Google Play Integrity (through Firebase App Check) checks that the app is the genuine one from Google Play on a genuine Android device; this check does not send us your personal data. Invite data is used only for invites and to prevent fraud. It is not sold and not used for ads.</p>
 
 <h2>What goes to Google Gemini</h2>
 <p>Only when you use an AI feature (scan, chat or voice), the picture of the screen, your question or your voice is sent directly from your phone to Google's Gemini API with your own key. Google's terms and privacy policy apply to that.</p>
@@ -31,26 +43,26 @@ a{color:#ffb020}
 <p>The app has no access to your gallery. It receives only the picture you choose.</p>
 
 <h2>Ads</h2>
-<p>The free version shows ads from Google AdMob. To show, measure and protect ads, Google may collect your advertising ID and other device identifiers, IP address and approximate location from it, how you interact with the app and its ads, and diagnostic information. Where the law requires it (for example in the EU and the UK), you are asked for consent first and can change your choice on the Remove ads page in Settings. Your charts, history, chats and voice are never used for ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. You can reset or delete your advertising ID in your phone's settings. With Remove ads, no ads are shown.</p>
+<p>NextCandle shows ads from Google AdMob. To show, measure and protect ads, Google may collect your advertising ID and other device identifiers, IP address and approximate location from it, how you interact with the app and its ads, and diagnostic information. Where the law requires it (for example in the EU and the UK), you are asked for consent first and can change your choice in Settings, Account. Your charts, history, chats and voice are never used for ads. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. You can reset or delete your advertising ID in your phone's settings. While you have Premium, no ads are shown.</p>
 
-<h2>Google account</h2>
-<p>Signing in with Google is optional. Your name and email are stored only on your phone, to show your account in Settings. They are not sent to us.</p>
+<h2>Payments</h2>
+<p>NextCandle sells nothing and asks for no payment details. Premium is earned only by inviting friends.</p>
 
-<h2>Purchases</h2>
-<p>Remove ads is sold and paid for through Google Play. We never see your card details. If you are signed in, a one-way code made from your email goes with the purchase so that support can find it.</p>
+<h2>How long we keep data</h2>
+<p>Your account and invite code are kept until you delete your account. Invite records and the one-way phone codes are kept after that, without your name or email, only to stop the same phone or account from being counted again.</p>
 
 <h2 id="delete">Deleting your account and data</h2>
 <ul>
-<li>Google account: Settings, Remove ads, Sign out and delete account data. Your name and email are deleted from the phone at once. No copy exists anywhere else.</li>
+<li><b>In the app:</b> Settings, Account, Delete account. Your NextCandle account (name, email, account ID) and your invite code are deleted at once.</li>
+<li><b>Without the app:</b> send an email from the Google address you signed in with to the contact email shown on NextCandle's Google Play page, with the subject "Delete my NextCandle account". We delete the account and invite code within 30 days and confirm by email.</li>
 <li>History and pictures: Settings, Delete all history.</li>
 <li>Gemini API key: Settings, Gemini API key, Remove key.</li>
 <li>Uninstalling the app removes everything it stored on the phone.</li>
-<li>Purchase records are kept by Google Play under its own policy. A yearly plan is cancelled in Google Play, Subscriptions.</li>
 </ul>
 
 <h2>Children</h2>
 <p>NextCandle is for adults. It is not directed at children.</p>
 
 <h2>Contact</h2>
-<p>Questions about privacy: use the contact address on NextCandle's Google Play page.</p>
+<p>Questions about privacy: use the contact email on NextCandle's Google Play page.</p>
 </main></body></html>
